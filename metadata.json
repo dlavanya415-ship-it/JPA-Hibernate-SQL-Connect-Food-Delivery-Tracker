@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery Tracker — Level 19 JPA Workbench",
+  "description": "Java 21, Maven, and Spring Boot 3.4+ JPA/Hibernate SQL Connect project for batch-seeding, querying, filtering, and paginating 35,000 food delivery records with interactive exploration and file download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
